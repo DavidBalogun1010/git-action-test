@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '00 8 * * *' # At 00:00 on Monday
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
